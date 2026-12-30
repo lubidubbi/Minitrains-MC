@@ -1,0 +1,6 @@
+{
+ "block.minitrains.straight_track": "Raised Track",
+ "block.minitrains.curved_track": "Curved Raised Track",
+ "block.minitrains.crossing_track": "Track Crossing",
+ "block.minitrains.buffer_stop": "Buffer Stop"
+}

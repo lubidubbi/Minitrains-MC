@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "minitrains:block/buffer_stop"
+  },
+  "facing=east": {
+   "model": "minitrains:block/buffer_stop",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "minitrains:block/buffer_stop",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "minitrains:block/buffer_stop",
+   "y": 270
+  }
+ }
+}
